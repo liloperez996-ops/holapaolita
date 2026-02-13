@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para mi Paolita 💖</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Protest+Riot&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="heart"></canvas>
+
+    <div class="container">
+      <header class="header">
+        <h1>Para ti, Paolita 💌</h1>
+        <p class="sub">
+          Una sorpresa hecha con mucho amor por tu novio Jesus.
+        </p>
+      </header>
+
+      <!-- Intro -->
+      <section class="card" id="preguntaInicial">
+        <p class="texto-principal">
+          Desde que entraste en mi vida, todo es más bonito, mucho más feliz... 💫
+        </p>
+        <p>¿Lista para responder unas preguntitas románticas?</p>
+        <button class="btn btn-primary" id="btnComenzar">Comenzar</button>
+      </section>
+
+      <!-- Preguntas -->
+      <section class="card oculto" id="pregunta1">
+        <p>
+          1. ¿Te gusta cuando te hago reír aunque mis chistes sean bien malos? 😆
+        </p>
+        <div class="buttons">
+          <button class="btn btn-si" data-next="pregunta2">
+            Obvio que sí 💕
+          </button>
+          <button class="btn btn-no-mueve">Mmm... no tanto</button>
+        </div>
+      </section>
+
+      <section class="card oculto" id="pregunta2">
+        <p>
+          2. Cuando piensas en tu futuro, ¿me ves ahí agarrando tu mano? ✨
+        </p>
+        <div class="buttons">
+          <button class="btn btn-si" data-next="pregunta3">
+            Siempre te veo ahí 😍
+          </button>
+          <button class="btn btn-no-mueve">No estoy segura...</button>
+        </div>
+      </section>
+
+      <section class="card oculto" id="pregunta3">
+        <p>
+          3. ¿Te gusta cuando te escribo mensajes largos diciéndote todo lo que siento? 📱
+        </p>
+        <div class="buttons">
+          <button class="btn btn-si" data-next="pregunta4">
+            Me encantan tus mensajes 💖
+          </button>
+          <button class="btn btn-no-mueve">Mejor cortitos</button>
+        </div>
+      </section>
+
+      <section class="card oculto" id="pregunta4">
+        <p>
+          4. Si tuvieras que elegir compañero de aventuras, ¿me seguirías eligiendo a mí? 🌙
+        </p>
+        <div class="buttons">
+          <button class="btn btn-si" data-next="pregunta5">
+            Siempre te elijo a ti ❤️
+          </button>
+          <button class="btn btn-no-mueve">Tal vez no</button>
+        </div>
+      </section>
+
+      <section class="card oculto" id="pregunta5">
+        <p>
+          5. ¿Te gusta la idea de que sigamos construyendo muchos recuerdos juntos? 📸
+        </p>
+        <div class="buttons">
+          <button class="btn btn-si" data-next="preguntaFinal">
+            Me encanta esa idea 💕
+          </button>
+          <button class="btn btn-no-mueve">No sé...</button>
+        </div>
+      </section>
+
+      <!-- Pregunta final épica (ya son novios) -->
+      <section class="card oculto" id="preguntaFinal">
+        <h2>Ahora sí viene lo más bonito... 🥺</h2>
+        <p class="texto-principal">
+          Paolita, mi amor... ¿quieres ser mi reina de por vida, la dueña de mi corazón y la que gobierne mi mundo? 👑❤️
+        </p>
+        <div class="buttons">
+          <button class="btn btn-si" id="btnSiFinal">
+            Sí, seré tu reina 💘
+          </button>
+          <button class="btn btn-no" id="btnNoFinal">No 😈</button>
+        </div>
+      </section>
+
+      <!-- Juego: mensaje oculto (fecha del primer beso) -->
+      <section class="card oculto" id="juegoBeso">
+        <h2>Nivel secreto de amor 💘</h2>
+        <p class="texto-principal">
+          Para desbloquear el mensaje oculto, tienes que recordar algo muy especial...
+        </p>
+        <p>
+          Escribe la fecha de nuestro primer beso exactamente como va.
+        </p>
+
+        <input
+          type="text"
+          id="inputFecha"
+          class="input-fecha"
+          placeholder="Escribe aquí la fecha"
+          autocomplete="off"
+        />
+        <div class="buttons">
+          <button class="btn btn-primary" id="btnComprobarFecha">
+            Comprobar
+          </button>
+        </div>
+        <p class="nota-juego">
+          Si te equivocas, no pasa nada, lo intentas otra vez. Yo sé que tu memoria sí funciona. 😜
+        </p>
+      </section>
+
+      <!-- Mensaje final feliz -->
+      <section class="card oculto" id="finalFeliz">
+        <h2>¡Mi reina dijo que sí! 🥰</h2>
+        <p>
+          Desde hoy y para siempre, quedas coronada como la reina de mi vida, de mis días, de mis risas
+          y de cada línea de código que escribo pensando en ti. 💑
+        </p>
+        <p>
+          Prometo seguir haciéndote reír, cuidarte, apoyarte y recordarte todos los días
+          lo importante y especial que eres para mí. ✨
+        </p>
+        <p class="firma">
+          Con todo mi amor, de parte de Jesús que te ama más y mucho más del infinito. ❤️
+        </p>
+        <p class="pollito">
+          Ah, y por resolver todo esto con tu corazón...  
+          <strong>¡Te ganaste un pollito al paso cuando nos veamos! 🐥🍗</strong>
+        </p>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
